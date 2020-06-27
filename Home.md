@@ -5,5 +5,8 @@ I created The CSharp Collection as a way to learn C# and to learn how to use Vis
 
 ## What's included?
 * Color Buttons
-* CSharpCalc
+* C#Calc
+* Tic Tac No
+* C#Notes
+* C#Search
 * The About Screen
